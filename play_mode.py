@@ -53,8 +53,6 @@ def init():
         game_world.add_collision_pair('zombie:ball', zombie, None)
         game_world.add_collision_pair('boy:zombie', None, zombie)
 
-    print(game_world.collision_pairs)
-
 def update():
     game_world.update()
     game_world.handle_collisions()
