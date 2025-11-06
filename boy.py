@@ -168,11 +168,11 @@ class Boy:
     def fire_ball(self):
         if self.ball_count > 0:
             self.ball_count -= 1
-            newBall = Ball(self.x+self.face_dir*40, self.y+100, self.face_dir * 15)
+            newBall = Ball(self.x+self.face_dir*40, self.y+100, self.face_dir * 15, 10)
             game_world.add_object(newBall, 2)
             game_world.add_collision_pair('grass:ball', None, newBall)
             game_world.add_collision_pair('boy:ball', None, newBall)
-            print(game_world.collision_pairs)
+            game_world.add_collision_pair('zombie:ball', None, newBall)
 
     def get_bb(self):
         left, bottom, right, top = self.offset[self.state_machine.cur_state]
