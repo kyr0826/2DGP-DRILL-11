@@ -91,7 +91,6 @@ class Sleep:
     def do(self):
         self.boy.frame = (self.boy.frame + FRAMES_PER_ACTION * ACTION_PER_TIME * game_framework.frame_time) % 8
 
-
     def handle_event(self, event):
         pass
 
